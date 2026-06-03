@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zero-fsod"
+version = "0.1.0"
+description = "Few-shot object detection submission pipeline that calls a ZERO-shot detector over HTTP."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "numpy",
+    "pillow",
+    "requests",
+    "tqdm",
+    "pycocotools",
+    # torch / torchvision are used for box ops (batched_nms) and the optional
+    # local re-classifier. They are heavy; install the build that matches your
+    # CUDA/CPU setup. See README.
+    "torch",
+    "torchvision",
+    # transformers / peft are only needed for the optional adapt re-classifier
+    # and the DINO crop embedder used by subsample_shots.
+    "transformers",
+    "peft",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+zero-fsod-calibrate = "zero_fsod.cli.calibrate:main"
+zero-fsod-subsample = "zero_fsod.cli.subsample_shots:main"
+zero-fsod-submit = "zero_fsod.cli.get_submission:main"
+zero-fsod-search = "zero_fsod.cli.search_text_aliases:main"
+zero-fsod-reclassify = "zero_fsod.cli.reclassify_submission:main"
+zero-fsod-evaluate = "zero_fsod.cli.evaluate_submission:main"
+zero-fsod-collect = "zero_fsod.cli.collect_alias_search_submission:main"
+
+[tool.setuptools.packages.find]
+include = ["zero_fsod*"]

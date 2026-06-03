@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pipeline artifacts (data, model outputs, runs)
+data/
+submit/
+submit_valid/
+alias_search_runs/
+postprocess/runs/
+*.pkl
+*.zip
+*.log
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Paper / docs sources (kept out of the public code release)
+docs/

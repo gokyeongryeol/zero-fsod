@@ -1,0 +1,600 @@
+{
+  "actions-zzid2-zb1hq-fsod-amih": {
+    "Attack": [
+      "volleyball spike",
+      "spiking player",
+      "attacking volleyball player",
+      "hitting player near net"
+    ],
+    "Block": [
+      "volleyball block",
+      "blocking player",
+      "defensive block at net",
+      "raised hands blocker"
+    ],
+    "Defense": [
+      "volleyball dig",
+      "receiving player",
+      "defensive crouch",
+      "forearm pass posture"
+    ],
+    "Serve": [
+      "volleyball serve",
+      "serving player",
+      "jump serve",
+      "player serving ball"
+    ],
+    "Set": [
+      "volleyball set",
+      "setting player",
+      "overhead set",
+      "setter with raised hands"
+    ],
+    "ball": [
+      "volleyball",
+      "round ball",
+      "sports ball"
+    ]
+  },
+  "aerial-airport-7ap9o-fsod-ddgc": {
+    "airplane": [
+      "aircraft",
+      "plane",
+      "airliner",
+      "airplane on runway"
+    ]
+  },
+  "all-elements-fsod-mebv": {
+    "Button": [
+      "ui button",
+      "rectangular button",
+      "clickable button"
+    ],
+    "Check box": [
+      "unchecked checkbox",
+      "empty checkbox",
+      "square checkbox"
+    ],
+    "Checked Radio button": [
+      "selected radio button",
+      "filled radio button",
+      "radio button with dot"
+    ],
+    "Checked box": [
+      "checked checkbox",
+      "checkbox with check mark",
+      "selected checkbox"
+    ],
+    "Dropdown box": [
+      "dropdown field",
+      "select box",
+      "closed dropdown"
+    ],
+    "Dropdown expand": [
+      "dropdown arrow",
+      "expanded dropdown",
+      "dropdown menu control"
+    ],
+    "Icon": [
+      "ui icon",
+      "small interface symbol",
+      "toolbar icon"
+    ],
+    "Radio button": [
+      "unselected radio button",
+      "empty radio button",
+      "circular option button"
+    ],
+    "Scroll bar": [
+      "scrollbar",
+      "vertical scroll bar",
+      "scroll thumb"
+    ],
+    "Text box": [
+      "text input",
+      "input field",
+      "form text field"
+    ]
+  },
+  "aquarium-combined-fsod-gjvb": {
+    "fish": [
+      "small fish",
+      "aquarium fish",
+      "swimming fish"
+    ],
+    "jellyfish": [
+      "sea jelly",
+      "floating jellyfish",
+      "jellyfish bell"
+    ],
+    "penguin": [
+      "penguin bird",
+      "black and white penguin",
+      "standing penguin"
+    ],
+    "puffin": [
+      "puffin bird",
+      "seabird",
+      "orange beaked puffin"
+    ],
+    "shark": [
+      "aquarium shark",
+      "large shark",
+      "shark silhouette"
+    ],
+    "starfish": [
+      "sea star",
+      "five armed starfish",
+      "star-shaped sea animal"
+    ],
+    "stingray": [
+      "ray fish",
+      "flat stingray",
+      "swimming ray"
+    ]
+  },
+  "defect-detection-yjplx-fxobh-fsod-amdi": {
+    "defective fishplate": [
+      "damaged fishplate",
+      "broken rail fishplate",
+      "cracked fishplate"
+    ],
+    "fastener": [
+      "rail fastener",
+      "track fastener",
+      "metal clip fastener"
+    ],
+    "missing fastener": [
+      "empty fastener slot",
+      "absent rail fastener",
+      "missing rail clip"
+    ],
+    "non defective fishplate": [
+      "intact fishplate",
+      "normal fishplate",
+      "undamaged rail fishplate"
+    ]
+  },
+  "dentalai-i4clz-fsod-fsuo": {
+    "Cavity": [
+      "dental cavity",
+      "tooth decay",
+      "caries lesion"
+    ],
+    "Fillings": [
+      "dental filling",
+      "tooth filling",
+      "restoration filling"
+    ],
+    "Impacted Tooth": [
+      "impacted tooth",
+      "unerupted tooth",
+      "blocked wisdom tooth"
+    ],
+    "Implant": [
+      "dental implant",
+      "tooth implant",
+      "implant screw"
+    ]
+  },
+  "flir-camera-objects-fsod-tdqp": {
+    "bicycle": [
+      "bike",
+      "thermal bicycle",
+      "two wheeled bicycle"
+    ],
+    "car": [
+      "vehicle",
+      "thermal car",
+      "automobile"
+    ],
+    "dog": [
+      "thermal dog",
+      "canine",
+      "dog silhouette"
+    ],
+    "person": [
+      "human",
+      "pedestrian",
+      "thermal person"
+    ]
+  },
+  "gwhd2021-fsod-atsv": {
+    "Wheat Head": [
+      "wheat ear",
+      "grain head",
+      "wheat spike",
+      "crop head"
+    ]
+  },
+  "lacrosse-object-detection-fsod-uxkt": {
+    "Goalie": [
+      "lacrosse goalie",
+      "goalkeeper",
+      "player in goal"
+    ],
+    "Longpole": [
+      "long pole player",
+      "defensive long stick",
+      "lacrosse longpole"
+    ],
+    "Referee": [
+      "lacrosse referee",
+      "official",
+      "striped referee"
+    ],
+    "Shortstick": [
+      "short stick player",
+      "lacrosse shortstick",
+      "field player with short stick"
+    ]
+  },
+  "new-defects-in-wood-uewd1-fsod-tffp": {
+    "Crack": [
+      "wood crack",
+      "linear crack",
+      "split in wood"
+    ],
+    "Dead knot": [
+      "dark dead knot",
+      "dry knot",
+      "black wood knot"
+    ],
+    "Holes": [
+      "wood hole",
+      "small hole",
+      "round hole in wood"
+    ],
+    "Live knot": [
+      "healthy knot",
+      "light wood knot",
+      "solid knot"
+    ],
+    "knot with crack": [
+      "cracked knot",
+      "wood knot crack",
+      "knot split"
+    ]
+  },
+  "orionproducts-vtl2z-fsod-puhv": {
+    "Candy Boom": [
+      "Candy Boom package",
+      "Candy Boom candy",
+      "red Candy Boom wrapper"
+    ],
+    "Chocopie Dark": [
+      "Chocopie Dark package",
+      "dark Chocopie box",
+      "brown Chocopie wrapper"
+    ],
+    "Chocopie Nor": [
+      "Chocopie original package",
+      "normal Chocopie box",
+      "blue Chocopie wrapper"
+    ],
+    "Marine Boy": [
+      "Marine Boy package",
+      "Marine Boy snack",
+      "blue Marine Boy wrapper"
+    ],
+    "OStar Red": [
+      "OStar red package",
+      "red OStar bag",
+      "OStar red snack"
+    ],
+    "OStar Yellow": [
+      "OStar yellow package",
+      "yellow OStar bag",
+      "OStar yellow snack"
+    ],
+    "Swing Maxx": [
+      "Swing Maxx package",
+      "Swing Maxx snack",
+      "dark Swing Maxx wrapper"
+    ],
+    "Swing Nor": [
+      "Swing normal package",
+      "Swing snack bag",
+      "green Swing wrapper"
+    ]
+  },
+  "paper-parts-fsod-rmrg": {
+    "author": [
+      "author line",
+      "paper authors",
+      "author names"
+    ],
+    "chapter": [
+      "chapter heading",
+      "chapter title",
+      "chapter label"
+    ],
+    "equation": [
+      "math equation",
+      "formula",
+      "displayed equation"
+    ],
+    "equation number": [
+      "formula number",
+      "numbered equation label",
+      "equation index"
+    ],
+    "figure": [
+      "paper figure",
+      "image figure",
+      "diagram figure"
+    ],
+    "figure caption": [
+      "caption below figure",
+      "figure description",
+      "figure label text"
+    ],
+    "footnote": [
+      "footnote text",
+      "bottom note",
+      "page footnote"
+    ],
+    "list of content heading": [
+      "table of contents heading",
+      "contents heading",
+      "toc section heading"
+    ],
+    "list of content text": [
+      "contents entry",
+      "table of contents entry",
+      "toc text line"
+    ],
+    "page number": [
+      "page numeral",
+      "page index",
+      "printed page number"
+    ],
+    "paragraph": [
+      "body text paragraph",
+      "text block",
+      "main paragraph"
+    ],
+    "reference text": [
+      "bibliography entry",
+      "reference entry",
+      "citation list text"
+    ],
+    "section": [
+      "section heading",
+      "section title",
+      "numbered section"
+    ],
+    "subsection": [
+      "subsection heading",
+      "subsection title",
+      "numbered subsection"
+    ],
+    "subsubsection": [
+      "subsubsection heading",
+      "minor section heading",
+      "nested section title"
+    ],
+    "table": [
+      "paper table",
+      "data table",
+      "tabular grid"
+    ],
+    "table caption": [
+      "caption above table",
+      "table label text",
+      "table description"
+    ],
+    "table of contents text": [
+      "toc entry",
+      "contents text",
+      "table of contents line"
+    ],
+    "title": [
+      "paper title",
+      "document title",
+      "main title"
+    ]
+  },
+  "recode-waste-czvmg-fsod-yxsw": {
+    "aggregate": [
+      "rubble aggregate",
+      "stone aggregate",
+      "gravel waste"
+    ],
+    "cardboard": [
+      "cardboard waste",
+      "paperboard",
+      "corrugated cardboard"
+    ],
+    "hard plastic": [
+      "rigid plastic",
+      "hard plastic waste",
+      "plastic container"
+    ],
+    "metal": [
+      "metal waste",
+      "scrap metal",
+      "metal object"
+    ],
+    "soft plastic": [
+      "plastic film",
+      "flexible plastic",
+      "soft plastic bag"
+    ],
+    "timber": [
+      "wood waste",
+      "lumber",
+      "timber piece"
+    ]
+  },
+  "soda-bottles-fsod-haga": {
+    "coca-cola": [
+      "Coke bottle",
+      "Coca Cola bottle",
+      "red label soda bottle"
+    ],
+    "fanta": [
+      "Fanta bottle",
+      "orange soda bottle",
+      "orange label bottle"
+    ],
+    "sprite": [
+      "Sprite bottle",
+      "green label soda bottle",
+      "lemon lime soda bottle"
+    ]
+  },
+  "the-dreidel-project-anzyr-fsod-zejm": {
+    "Dreidel": [
+      "dreidel toy",
+      "four-sided spinning top",
+      "stationary dreidel"
+    ],
+    "Gimel": [
+      "gimel symbol",
+      "Hebrew gimel letter",
+      "dreidel gimel side"
+    ],
+    "Hay": [
+      "hay symbol",
+      "Hebrew hay letter",
+      "dreidel hay side"
+    ],
+    "Nun": [
+      "nun symbol",
+      "Hebrew nun letter",
+      "dreidel nun side"
+    ],
+    "Shin": [
+      "shin symbol",
+      "Hebrew shin letter",
+      "dreidel shin side"
+    ],
+    "Spinning Dreidel": [
+      "spinning top motion",
+      "blurred spinning dreidel",
+      "rotating dreidel"
+    ]
+  },
+  "trail-camera-fsod-egos": {
+    "Deer": [
+      "white-tailed deer",
+      "wild deer",
+      "deer in trail camera"
+    ],
+    "Hog": [
+      "wild hog",
+      "feral pig",
+      "boar in trail camera"
+    ]
+  },
+  "water-meter-jbktv-7vz5k-fsod-ftoz": {
+    "0": [
+      "digit zero",
+      "number zero",
+      "water meter zero"
+    ],
+    "1": [
+      "digit one",
+      "number one",
+      "water meter one"
+    ],
+    "2": [
+      "digit two",
+      "number two",
+      "water meter two"
+    ],
+    "3": [
+      "digit three",
+      "number three",
+      "water meter three"
+    ],
+    "4": [
+      "digit four",
+      "number four",
+      "water meter four"
+    ],
+    "5": [
+      "digit five",
+      "number five",
+      "water meter five"
+    ],
+    "6": [
+      "digit six",
+      "number six",
+      "water meter six"
+    ],
+    "7": [
+      "digit seven",
+      "number seven",
+      "water meter seven"
+    ],
+    "8": [
+      "digit eight",
+      "number eight",
+      "water meter eight"
+    ],
+    "9": [
+      "digit nine",
+      "number nine",
+      "water meter nine"
+    ]
+  },
+  "wb-prova-stqnm-fsod-rbvg": {
+    "Adult": [
+      "adult pig",
+      "mature pig",
+      "large pig"
+    ],
+    "Juvenile": [
+      "juvenile pig",
+      "young pig",
+      "medium pig"
+    ],
+    "Piglet": [
+      "baby pig",
+      "small piglet",
+      "young piglet"
+    ]
+  },
+  "wildfire-smoke-fsod-myxt": {
+    "smoke": [
+      "wildfire smoke",
+      "smoke plume",
+      "gray smoke cloud",
+      "forest fire smoke"
+    ]
+  },
+  "x-ray-id-zfisb-fsod-dyjv": {
+    "DIP": [
+      "distal interphalangeal joint",
+      "finger DIP joint",
+      "distal finger joint"
+    ],
+    "MCP": [
+      "metacarpophalangeal joint",
+      "knuckle joint",
+      "finger MCP joint"
+    ],
+    "PIP": [
+      "proximal interphalangeal joint",
+      "finger PIP joint",
+      "middle finger joint"
+    ],
+    "Radius": [
+      "radius bone",
+      "forearm radius",
+      "radial bone"
+    ],
+    "Ulna": [
+      "ulna bone",
+      "forearm ulna",
+      "ulnar bone"
+    ],
+    "Wrist": [
+      "wrist joint",
+      "carpal region",
+      "wrist bones"
+    ]
+  }
+}
